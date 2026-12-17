@@ -21,13 +21,17 @@ These are descriptive scores. A recording can appear in several pairs, so the pa
 3. **Compare recordings.** At each aligned time bin, the posterior probabilities weight the contributions of all mode pairs. This lets recordings have different numbers of modes without assigning a single best match.
 4. **Check sensitivity.** Compare the full score with a stimulus-only score and an emission-plus-temporal score. The latter follows algebraically from the equal weights. See the [comparison table](results/reference/block_ablation/block_ablation_selected_comparisons.csv).
 
-## Research contributions
+## My contributions
 
 **Sichen Chen, PhD** · SUNY Upstate Medical University
 
-My work on this collaborative project included HMM model comparison using time-ordered validation, methods for comparing population activity across recordings, permutation tests for reproducibility and visualization of model results.
+- **HMM implementation.** I wrote the [hidden Markov model code](hmm_pkg/) from scratch and compared models using time-ordered validation and held-out likelihood.
+- **Cross-recording similarity.** I proposed and implemented the [posterior-weighted similarity method](retina_match/final_similarity.py). It compares activity patterns across recordings by weighting all mode pairs at aligned time bins, without requiring a one-to-one match between states.
+- **Statistical validation.** I developed permutation tests to assess reproducibility across recordings and visualized the results for our research team.
 
-Related manuscript by Sichen Chen, J. Jin, M. J. Shaik and D. Babino, *Retinal ganglion cell populations share a common set of latent activity modes that reorganize with circuit state*.
+## Methodological foundations
+
+The retinal population model builds on [Prentice et al. (2016)](https://doi.org/10.1371/journal.pcbi.1005148). Within each latent mode, a [Chow–Liu dependence tree](https://doi.org/10.1109/TIT.1968.1054142) represents dependencies among cells. My [emission implementation](hmm_pkg/emissions_prentice_l1.py) follows Equation 27 of Prentice et al. to apply an L1 soft threshold to weighted within-mode covariances.
 
 ## Reproduce the results
 
@@ -87,3 +91,14 @@ Model and fingerprint NPZ files contain Python dictionary arrays. Load only trus
 
 The mode-composition tables were added from the inspected local Prentice plot pack. Numerical columns are unchanged; machine-specific `bundle_path` and `run_dir` columns were removed from the detailed tables. In the archived figure numbering, Figs. 4D and 6C use WT run 2 only; Fig. 5D uses baseline run 2 for manuscript WT8 and WT10. Do not pool run 1 and run 2 rows as independent retinas. See `docs/DATA.md`.
 
+## References and related work
+
+### Methods
+
+- Chow, C. K., & Liu, C. N. (1968). [Approximating discrete probability distributions with dependence trees](https://doi.org/10.1109/TIT.1968.1054142). *IEEE Transactions on Information Theory*, 14(3), 462–467.
+- Prentice, J. S., et al. (2016). [Error-Robust Modes of the Retinal Population Code](https://doi.org/10.1371/journal.pcbi.1005148). *PLOS Computational Biology*, 12(11), e1005148.
+
+### Related research
+
+- Chen, S., Jin, J., Shaik, M. J., & Babino, D. *Retinal ganglion cell populations share a common set of latent activity modes that reorganize with circuit state*. Manuscript submitted for publication.
+- Shaik, M. J., Chen, S., Jin, J., & Babino, D. (2026). [PHASOR: An Open-Source Pipeline for Hidden Markov Model Analysis of Stimulus-Locked Retinal Multielectrode-Array Population Activity](https://doi.org/10.64898/2026.10.27.762251). *bioRxiv* preprint.
