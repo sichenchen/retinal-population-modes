@@ -1,0 +1,2 @@
+n_pairs,n_permutations,observed_mean_pct,null_mean_pct,null_q025_pct,null_q975_pct,p_value_one_sided
+10,500,79.7543896607533,61.66818784551339,59.229039320658586,64.05800729919066,0.001996007984031936

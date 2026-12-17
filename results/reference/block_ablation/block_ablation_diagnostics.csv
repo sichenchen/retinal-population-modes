@@ -1,0 +1,2 @@
+overlap_sigma,n_recordings,n_pairs,pearson_full_vs_emission_temporal,pearson_full_vs_stimulus_only,mean_abs_full_minus_emission_temporal,mean_abs_full_minus_stimulus_only
+0.6697811566101117,30,435,0.9714570535623387,0.8314740559203498,2.443439006659785,4.88687801331957

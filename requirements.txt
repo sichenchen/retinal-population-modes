@@ -1,0 +1,8 @@
+# Direct dependencies; not an exact lockfile of the original training environment.
+numpy>=2.0
+pandas>=2.2.2
+matplotlib
+seaborn
+networkx
+scipy
+jupyterlab
