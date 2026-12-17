@@ -102,3 +102,7 @@ The mode-composition tables were added from the inspected local Prentice plot pa
 
 - Chen, S., Jin, J., Shaik, M. J., & Babino, D. *Retinal ganglion cell populations share a common set of latent activity modes that reorganize with circuit state*. Manuscript submitted for publication.
 - Shaik, M. J., Chen, S., Jin, J., & Babino, D. (2026). [PHASOR: An Open-Source Pipeline for Hidden Markov Model Analysis of Stimulus-Locked Retinal Multielectrode-Array Population Activity](https://doi.org/10.64898/2026.10.27.762251). *bioRxiv* preprint.
+
+### AI-Assisted Development
+
+> AI tools were used to assist with code organization, debugging, documentation, and visualization. The statistical methodology, model design, and research decisions were developed by the authors. All AI-assisted outputs were reviewed and validated by the authors.
